@@ -336,6 +336,9 @@ body {
   border-radius: 0 8px 8px 0;
 }
 
+.note + .note { margin-top: 12px; }
+.note a { color: inherit; }
+
 :focus-visible {
   outline       : 2px solid var(--accent);
   outline-offset: 2px;
